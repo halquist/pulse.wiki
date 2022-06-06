@@ -10,7 +10,7 @@
   updatedAt timestamp [not null]
 }`
 
-table Polls {
+`table Polls {
   id int [primary key, not null]
   userId int [not null, ref: > Users.id]
   title varchar(100) [not null]
@@ -23,9 +23,9 @@ table Polls {
   endTime date [not null]
   createdAt timestamp [not null]
   updatedAt timestamp [not null]
- }
+ }`
 
-table Comments {
+`table Comments {
   id int [primary key, not null]
   body text [not null]
   userId int [not null, ref: > Users.id]
@@ -34,16 +34,16 @@ table Comments {
   commentId int
   createdAt timestamp [not null]
   updatedAt timestamp [not null]
-}
+}`
 
-table Tags {
+`table Tags {
   id int [primary key, not null]
   tagName varchar(50) [not null]
   createdAt timestamp [not null]
   updatedAt timestamp [not null]
-}
+}`
 
-table PollTags {
+`table PollTags {
   pollId int [not null, ref: > Polls.id]
   tagId int [not null, ref: > Tags.id]
-}
+}`
