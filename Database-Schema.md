@@ -1,4 +1,6 @@
-![PulseDBSchema](https://user-images.githubusercontent.com/20021488/172240201-5008d12d-89e6-4aa6-beaa-f5d7ddb6d6c1.png)
+
+![PulseDBSchema](https://user-images.githubusercontent.com/20021488/172240658-721f9349-279d-4257-84c9-0f5a0551b177.png)
+
 
 `table Users {
   id int [primary key, not null]
@@ -15,6 +17,7 @@
   userId int [not null, ref: > Users.id]
   title varchar(100) [not null]
   description text [not null]
+  imageUrl varchar(2048) 
   optionOneTitle varchar(100) [not null]
   optionTwoTitle varchar(100) [not null]
   optionOneVotes integer 
