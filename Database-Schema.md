@@ -1,6 +1,6 @@
 ![PulseDBSchema](https://user-images.githubusercontent.com/20021488/172240201-5008d12d-89e6-4aa6-beaa-f5d7ddb6d6c1.png)
 
-table Users {
+`table Users {
   id int [primary key, not null]
   username varchar(100) [not null]
   email varchar(255) [not null, unique]
@@ -8,7 +8,7 @@ table Users {
   profileImageUrl varchar(2048) 
   createdAt timestamp [not null]
   updatedAt timestamp [not null]
-}
+}`
 
 table Polls {
   id int [primary key, not null]
