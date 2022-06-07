@@ -1,5 +1,5 @@
 
-![PulseDBSchema](https://user-images.githubusercontent.com/20021488/172240658-721f9349-279d-4257-84c9-0f5a0551b177.png)
+![PulseDBSchema](https://user-images.githubusercontent.com/20021488/172417922-893a88f8-f123-4353-8525-af56c65a108e.png)
 
 
 `table Users {
