@@ -18,6 +18,7 @@
 # Comments
 ## Create Comments
 * As a logged in user I want to be able to post a comment on any poll to participate in the discussion of that topic
+  * I also want to be able to reply to comments other user's have posted
 
 ## View Comments
 * As a logged in or logged out user I want to be able to view all comments on a poll from that poll's detail page
@@ -31,6 +32,7 @@
 # Sign Up
 * As a logged out user I want to be able to create an account 
   * So I can create polls and comment on polls
+  * So that I can accumulate bpm to purchase new profile images and create and vote on polls
 
 # Log In
 * As a logged out user I want to be able to sign in to the web page
