@@ -5,8 +5,8 @@ Pulse is a social polling app for creating, browsing, and participating in polls
 ## 1. Polls
 * Logged in users can create polls 
 * Logged in users can delete their polls at any time
-* Logged in users can update their polls during a short time period after they post the poll, but before it is active (about 20 minutes)
-* All users can browse active or finished polls
+* Logged in users can update their polls. They can change the description with no other effect, but changing the title or either poll choice after any vote has been cast will delete all votes on the poll.
+* All users can browse the latest polls, the most voted on polls, or the polls posted by a specific user.
 
 ## 2. Comments
 * Logged in users can add comments to polls, or reply to other comments
@@ -15,11 +15,12 @@ Pulse is a social polling app for creating, browsing, and participating in polls
 
 # Bonus features
 
-## 1. Tags
-* Logged in users can add tags to their polls when creating them to help others find their polls based on categories
-* All users can view the tags added to a poll
+## 1. Bpm
+* After creating a new account a user receives a starting amount of bpm (site currency)
+* Logged in users will get a random amount of bpm every time they vote on another user's poll
+* Voting and creating polls costs bpm
+* Logged in users can spend bpm at the store to change their profile image
 
-## 2. Search
-* All users can search for polls using keywords
-* All users can search for polls using tags that have been added to those polls
-
+## 2. Store
+* Logged in users can browse the store for new profile images using any search terms they like
+* Logged in users can purchase a new profile image for the listed bpm price as long as they have enough bpm
